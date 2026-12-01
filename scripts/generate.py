@@ -157,25 +157,73 @@ def make_stats(d):
 
 def make_project_cards():
     cards = [
-        ("card_bdr", "MISSION 01", "AI BDR AGENT", "LangGraph · Groq", "#ff2e93"),
-        ("card_kainote", "MISSION 02", "KAINOTE", "Multi-Agent · RAG", "#00f5d4"),
-        ("card_report", "MISSION 03", "REPORT GEN", "FastAPI · docxtpl", "#ffb703"),
-        ("card_med", "MISSION 04", "MED TRANSCRIBE", "DeepGram · FastAPI", "#fb5607"),
+        (
+            "card_bdr", "MISSION 01", "AI BDR AGENT", "Lead Gen · Outreach Bot", "#ff2e93",
+            """
+            <!-- Bot Head + Radar + Outreach Mail -->
+            <rect x="75" y="52" width="60" height="44" rx="6" fill="#1e1038" stroke="#ff2e93" stroke-width="2"/>
+            <circle cx="93" cy="72" r="6" fill="#00f5d4"/><circle cx="117" cy="72" r="6" fill="#00f5d4"/>
+            <line x1="105" y1="42" x2="105" y2="52" stroke="#ffb703" stroke-width="2"/>
+            <circle cx="105" cy="40" r="3" fill="#ffb703"/>
+            <rect x="65" y="106" width="34" height="24" rx="2" fill="#0d0618" stroke="#00f5d4" stroke-width="1.5"/>
+            <polyline points="65,106 82,119 99,106" fill="none" stroke="#00f5d4" stroke-width="1.5"/>
+            <circle cx="130" cy="118" r="13" fill="none" stroke="#ffb703" stroke-width="1.5"/>
+            <circle cx="130" cy="118" r="5" fill="#ff2e93"/>
+            """
+        ),
+        (
+            "card_kainote", "MISSION 02", "KAINOTE", "Personal AI Workspace", "#00f5d4",
+            """
+            <!-- Multi-Agent Workspace: Notes + Calendar + AI Hub -->
+            <rect x="52" y="48" width="48" height="38" rx="3" fill="#1e1038" stroke="#00f5d4" stroke-width="1.5"/>
+            <line x1="60" y1="60" x2="90" y2="60" stroke="#ffb703" stroke-width="2"/>
+            <line x1="60" y1="70" x2="84" y2="70" stroke="#fff" stroke-width="1.5"/>
+            <rect x="110" y="48" width="48" height="38" rx="3" fill="#1e1038" stroke="#ff2e93" stroke-width="1.5"/>
+            <rect x="118" y="57" width="8" height="8" fill="#00f5d4"/><rect x="130" y="57" width="8" height="8" fill="#ffb703"/>
+            <rect x="142" y="57" width="8" height="8" fill="#ff2e93"/><rect x="118" y="69" width="8" height="8" fill="#fff"/>
+            <rect x="52" y="94" width="106" height="40" rx="4" fill="#1e1038" stroke="#ffb703" stroke-width="1.5"/>
+            <circle cx="105" cy="114" r="11" fill="#ff2e93"/>
+            <text x="105" y="118" text-anchor="middle" fill="#fff" font-family="Courier New" font-size="11" font-weight="bold">AI</text>
+            """
+        ),
+        (
+            "card_report", "MISSION 03", "REPORT GEN", "Automated Docs · LLM", "#ffb703",
+            """
+            <!-- Automated Document Sheet -->
+            <rect x="70" y="46" width="70" height="88" rx="3" fill="#1e1038" stroke="#ffb703" stroke-width="2"/>
+            <rect x="82" y="58" width="32" height="6" fill="#ff2e93"/>
+            <line x1="82" y1="74" x2="128" y2="74" stroke="#00f5d4" stroke-width="2"/>
+            <line x1="82" y1="86" x2="128" y2="86" stroke="#fff" stroke-width="1.5"/>
+            <line x1="82" y1="98" x2="118" y2="98" stroke="#fff" stroke-width="1.5"/>
+            <circle cx="126" cy="118" r="10" fill="#00f5d4"/>
+            <text x="126" y="122" text-anchor="middle" fill="#0d0618" font-family="Courier New" font-size="12" font-weight="bold">✓</text>
+            """
+        ),
+        (
+            "card_med", "MISSION 04", "MED TRANSCRIBE", "Live Voice · DeepGram", "#fb5607",
+            """
+            <!-- Medical Cross + Live Audio Waveform -->
+            <rect x="97" y="46" width="16" height="36" fill="#ff2e93"/>
+            <rect x="87" y="56" width="36" height="16" fill="#ff2e93"/>
+            <rect x="55" y="94" width="100" height="38" rx="4" fill="#1e1038" stroke="#00f5d4" stroke-width="1.5"/>
+            <line x1="70" y1="113" x2="70" y2="113" stroke="#ffb703" stroke-width="3"/>
+            <line x1="80" y1="104" x2="80" y2="122" stroke="#00f5d4" stroke-width="3"/>
+            <line x1="90" y1="99" x2="90" y2="127" stroke="#ff2e93" stroke-width="3"/>
+            <line x1="100" y1="106" x2="100" y2="120" stroke="#ffb703" stroke-width="3"/>
+            <line x1="110" y1="98" x2="110" y2="128" stroke="#00f5d4" stroke-width="3"/>
+            <line x1="120" y1="105" x2="120" y2="121" stroke="#ff2e93" stroke-width="3"/>
+            <line x1="130" y1="108" x2="130" y2="118" stroke="#ffb703" stroke-width="3"/>
+            """
+        ),
     ]
-    for fname, tag, title, stack, accent in cards:
+    for fname, tag, title, stack, accent, art in cards:
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
   <rect width="210" height="210" rx="8" fill="#140826" stroke="{accent}" stroke-width="2"/>
-  <rect x="12" y="12" width="186" height="24" rx="3" fill="#0d0618"/>
-  <text x="105" y="29" text-anchor="middle" fill="{accent}" font-family="Courier New, monospace" font-size="12" font-weight="bold">{tag}</text>
-  <!-- Retro Pixel Building Silhouette -->
-  <rect x="65" y="54" width="80" height="84" fill="#1e1038" stroke="#00f5d4" stroke-width="1.5"/>
-  <rect x="78" y="68" width="14" height="14" fill="{accent}" opacity="0.85"/>
-  <rect x="118" y="68" width="14" height="14" fill="{accent}" opacity="0.85"/>
-  <rect x="78" y="92" width="14" height="14" fill="#00f5d4" opacity="0.7"/>
-  <rect x="118" y="92" width="14" height="14" fill="#00f5d4" opacity="0.7"/>
-  <rect x="96" y="116" width="18" height="22" fill="#0d0618"/>
-  <text x="105" y="168" text-anchor="middle" fill="#ffffff" font-family="Courier New, monospace" font-size="15" font-weight="bold">{title}</text>
-  <text x="105" y="188" text-anchor="middle" fill="#00f5d4" font-family="Courier New, monospace" font-size="11">{stack}</text>
+  <rect x="12" y="12" width="186" height="22" rx="3" fill="#0d0618"/>
+  <text x="105" y="27" text-anchor="middle" fill="{accent}" font-family="Courier New, monospace" font-size="11" font-weight="bold">{tag}</text>
+  {art}
+  <text x="105" y="166" text-anchor="middle" fill="#ffffff" font-family="Courier New, monospace" font-size="14" font-weight="bold">{title}</text>
+  <text x="105" y="186" text-anchor="middle" fill="#00f5d4" font-family="Courier New, monospace" font-size="10">{stack}</text>
 </svg>'''
         open(f"{OUT_DIR}/{fname}.svg", "w", encoding="utf-8").write(svg)
 
