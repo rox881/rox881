@@ -1,6 +1,10 @@
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Gaurav Kshirsagar — AI/ML Engineer" />
 </div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rox881&label=TOTAL+VISITS&color=ff2e93&style=for-the-badge" alt="Total Visits" />
+  <img src="https://komarev.com/ghpvc/?username=rox881-2026-12&label=DEC+2026+VISITS&color=00f5d4&style=for-the-badge" alt="Monthly Visits" />
+</p>
 
 <p align="center">
 I build practical, working AI systems — and I care just as much about <b>why they break</b> as why they work.
