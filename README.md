@@ -20,27 +20,9 @@ Currently focused on <b>AI Agents</b>, <b>RAG</b>, and <b>Production-grade LLM E
 
 ---
 
-### 🧭 About Me
-
-- 🎓 Final-year B.E. Computer Engineering (AI & ML), A.P. Shah Institute of Technology, University of Mumbai
-- 💼 Deep Learning Intern @ **UptoSkills** — shipped measurable improvements to production ML pipelines
-- 🧩 Building **KaiNote**, a multi-agent autonomous productivity workspace (LangGraph + RAG + local LLMs)
-- 🌱 Currently deepening: **LLM Engineering → Agent Architecture → Production AI Systems**
-- 🗣️ English · Hindi · Marathi
-
-> **Build → Break → Understand → Improve** 🚀
-
----
-
-### 🏆 Impact, Not Just Projects
-
-| Metric | Context |
-|---|---|
-| **28% reduction** in Word Error Rate | Faster-Whisper STT pipeline optimization @ UptoSkills |
-| **57% reduction** in hallucination rate | RAG pipeline tuning (retrieval grounding + prompt design) |
-| **Multi-agent system, built solo** | KaiNote — Notes, Tasks, Calendar, Search & Chat unified via LangGraph agents |
-
----
+<div align="center">
+  <img src="./assets/bio_impact.svg" width="100%" alt="About Me and Impact" />
+</div>
 
 ### 🕹️ Selected Missions (Click to Inspect)
 
