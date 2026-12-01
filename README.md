@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Gaurav Kshirsagar 👋</h1>
-<h3 align="center">AI/ML Engineer · Agentic AI · LLM Applications</h3>
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Gaurav Kshirsagar — AI/ML Engineer" />
+</div>
 
 <p align="center">
 I build practical, working AI systems — and I care just as much about <b>why they break</b> as why they work.
@@ -37,31 +38,26 @@ Currently focused on <b>AI Agents</b>, <b>RAG</b>, and <b>Production-grade LLM E
 
 ---
 
-### 🔬 Selected Work
+### 🕹️ Selected Missions (Click to Inspect)
 
-<table>
-<tr><td width="50%">
+<div align="center">
+  <a href="https://github.com/rox881/BDR-agent"><img src="./assets/card_bdr.svg" width="24%" alt="AI BDR Agent"/></a>
+  <a href="https://github.com/rox881/KaiNote"><img src="./assets/card_kainote.svg" width="24%" alt="KaiNote"/></a>
+  <a href="https://github.com/rox881/Automated-Report-and-Notice-Generator"><img src="./assets/card_report.svg" width="24%" alt="Report Generator"/></a>
+  <a href="https://github.com/rox881/medical-transcription_DOCTORS_APP"><img src="./assets/card_med.svg" width="24%" alt="Medical Transcription"/></a>
+</div>
 
-**🤖 [AI BDR Agent](https://github.com/rox881/BDR-agent)**
-Autonomous Human-in-the-Loop lead enrichment & outreach agent with CRM sync and Telegram approval workflows.
-`LangGraph` `Gemini` `Groq` `Tavily` `Google Sheets` `Telegram`
+---
 
-**🧠 [KaiNote](https://github.com/rox881/KaiNote)**
-Multi-agent AI workspace unifying notes, tasks, calendar, search & chat.
-`LangGraph` `RAG` `Ollama` `MCP` `FastAPI` `React` `SQLite`
+### 📊 Live Player Stats & Activity
 
-</td><td width="50%">
+<div align="center">
+  <img src="./assets/stats.svg" width="100%" alt="GitHub Stats HUD" />
+  <br/><br/>
+  <img src="./assets/contrib.svg" width="100%" alt="Contribution Highway" />
+</div>
 
-**📄 [Automated Report & Notice Generator](https://github.com/rox881/Automated-Report-and-Notice-Generator)**
-LLM-powered web app converting raw event details into formatted institutional Word documents.
-`FastAPI` `Groq` `docxtpl` `Jinja2` `SQLite`
-
-**🛡️ [medical-transcription_DOCTORS_APP](https://github.com/rox881/medical-transcription_DOCTORS_APP)**
-Live Transcription Generation — web app + FastAPI backend, DeepGram API.
-`DeepGram` `FastAPI` `Groq`
-
-</td></tr>
-</table>
+---
 
 ### ⚙️ Tools & Technologies
 
@@ -93,13 +89,6 @@ Live Transcription Generation — web app + FastAPI backend, DeepGram API.
     </td>
   </tr>
 </table>
-
-### 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=rox881&show_icons=true&hide_border=true&theme=transparent&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rox881&layout=compact&hide_border=true&theme=transparent" height="165"/>
-</div>
 
 ---
 
