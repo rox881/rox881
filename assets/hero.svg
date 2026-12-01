@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0318"/><stop offset="60%" stop-color="#240b4c"/><stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb703"/><stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="260" fill="url(#sky)"/>
+  <circle cx="450" cy="185" r="78" fill="url(#sun)"/>
+  <rect x="360" y="170" width="180" height="5" fill="#240b4c"/>
+  <rect x="360" y="185" width="180" height="7" fill="#240b4c"/>
+  <rect x="360" y="203" width="180" height="9" fill="#240b4c"/>
+  <rect x="0" y="145" width="70" height="115" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="65" y="115" width="60" height="145" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="120" y="150" width="55" height="110" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="170" y="95" width="75" height="165" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="240" y="135" width="65" height="125" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="595" y="125" width="65" height="135" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="655" y="90" width="75" height="170" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="725" y="140" width="60" height="120" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="780" y="110" width="65" height="150" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+<rect x="840" y="150" width="65" height="110" fill="#140826" stroke="#2d1254" stroke-width="1"/>
+  <rect y="220" width="900" height="40" fill="#0d0618"/>
+  <line x1="0" y1="220" x2="900" y2="220" stroke="#00f5d4" stroke-width="2" filter="url(#glow)"/>
+  <line x1="30" y1="-20" x2="20" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.20s" repeatCount="indefinite"/></line>
+<line x1="68" y1="-20" x2="58" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.45s" repeatCount="indefinite"/></line>
+<line x1="106" y1="-20" x2="96" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.70s" repeatCount="indefinite"/></line>
+<line x1="144" y1="-20" x2="134" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.95s" repeatCount="indefinite"/></line>
+<line x1="182" y1="-20" x2="172" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="2.20s" repeatCount="indefinite"/></line>
+<line x1="220" y1="-20" x2="210" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.20s" repeatCount="indefinite"/></line>
+<line x1="258" y1="-20" x2="248" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.45s" repeatCount="indefinite"/></line>
+<line x1="296" y1="-20" x2="286" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.70s" repeatCount="indefinite"/></line>
+<line x1="334" y1="-20" x2="324" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.95s" repeatCount="indefinite"/></line>
+<line x1="372" y1="-20" x2="362" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="2.20s" repeatCount="indefinite"/></line>
+<line x1="410" y1="-20" x2="400" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.20s" repeatCount="indefinite"/></line>
+<line x1="448" y1="-20" x2="438" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.45s" repeatCount="indefinite"/></line>
+<line x1="486" y1="-20" x2="476" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.70s" repeatCount="indefinite"/></line>
+<line x1="524" y1="-20" x2="514" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.95s" repeatCount="indefinite"/></line>
+<line x1="562" y1="-20" x2="552" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="2.20s" repeatCount="indefinite"/></line>
+<line x1="600" y1="-20" x2="590" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.20s" repeatCount="indefinite"/></line>
+<line x1="638" y1="-20" x2="628" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.45s" repeatCount="indefinite"/></line>
+<line x1="676" y1="-20" x2="666" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.70s" repeatCount="indefinite"/></line>
+<line x1="714" y1="-20" x2="704" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.95s" repeatCount="indefinite"/></line>
+<line x1="752" y1="-20" x2="742" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="2.20s" repeatCount="indefinite"/></line>
+<line x1="790" y1="-20" x2="780" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.20s" repeatCount="indefinite"/></line>
+<line x1="828" y1="-20" x2="818" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.45s" repeatCount="indefinite"/></line>
+<line x1="866" y1="-20" x2="856" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.70s" repeatCount="indefinite"/></line>
+<line x1="904" y1="-20" x2="894" y2="10" stroke="#00f5d4" stroke-width="1.2" opacity="0.35"><animateTransform attributeName="transform" type="translate" from="0 0" to="-40 280" dur="1.95s" repeatCount="indefinite"/></line>
+  <!-- GTA Wanted Stars HUD -->
+  <text x="875" y="34" text-anchor="end" fill="#ffb703" font-family="Courier New, monospace" font-size="18" font-weight="bold" filter="url(#glow)">★ ★ ★ ★ ★</text>
+  <text x="875" y="52" text-anchor="end" fill="#00f5d4" font-family="Courier New, monospace" font-size="11">MUMBAI // AI OPS</text>
+  <!-- Title -->
+  <text x="450" y="102" text-anchor="middle" fill="#ff2e93" font-family="Impact, Arial Black, sans-serif" font-size="62" letter-spacing="6" filter="url(#glow)">GAURAV</text>
+  <rect x="225" y="120" width="450" height="28" rx="4" fill="#0b0318" fill-opacity="0.85" stroke="#00f5d4" stroke-width="1.5"/>
+  <text x="450" y="139" text-anchor="middle" fill="#00f5d4" font-family="Courier New, monospace" font-size="14" font-weight="bold">AI/ML ENGINEER  //  AGENTIC AI  //  LLMs</text>
+  <!-- Animated Headlight Streak -->
+  <rect x="-120" y="236" width="90" height="4" rx="2" fill="#ffb703" filter="url(#glow)">
+    <animate attributeName="x" from="-120" to="950" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
