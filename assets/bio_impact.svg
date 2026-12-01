@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250">
+  <rect width="900" height="250" fill="#0d0618"/>
+  <!-- Left Card: Player Dossier -->
+  <rect x="10" y="10" width="465" height="230" rx="6" fill="#140826" stroke="#00f5d4" stroke-width="1.5"/>
+  <text x="28" y="36" fill="#00f5d4" font-family="Courier New, monospace" font-size="14" font-weight="bold">🧭 PLAYER DOSSIER // ABOUT ME</text>
+  <line x1="28" y1="45" x2="455" y2="45" stroke="#2d1254" stroke-width="1"/>
+  <g font-family="Courier New, monospace" font-size="11.5" fill="#e0d7ff">
+    <text x="28" y="68">🎓 Final-Yr B.E. AI &amp; ML @ APSIT, Mumbai Univ</text>
+    <text x="28" y="92">💼 DL Intern @ <tspan fill="#ffb703" font-weight="bold">UptoSkills</tspan> (Prod ML Pipelines)</text>
+    <text x="28" y="116">🧩 Building <tspan fill="#00f5d4" font-weight="bold">KaiNote</tspan> (Multi-Agent Workspace)</text>
+    <text x="28" y="140">🌱 Focus: <tspan fill="#ff2e93" font-weight="bold">LLM Eng → Agents → Prod AI</tspan></text>
+    <text x="28" y="164">🗣️ English · Hindi · Marathi</text>
+  </g>
+  <rect x="28" y="184" width="427" height="36" rx="4" fill="#0d0618" stroke="#ff2e93" stroke-width="1.2"/>
+  <text x="241" y="207" text-anchor="middle" fill="#ffb703" font-family="Courier New, monospace" font-size="13" font-weight="bold">BUILD → BREAK → UNDERSTAND → IMPROVE 🚀</text>
+
+  <!-- Right Card: Impact Achievements -->
+  <rect x="490" y="10" width="400" height="230" rx="6" fill="#140826" stroke="#ff2e93" stroke-width="1.5"/>
+  <text x="508" y="36" fill="#ff2e93" font-family="Courier New, monospace" font-size="14" font-weight="bold">🏆 MISSION IMPACT</text>
+  <line x1="508" y1="45" x2="872" y2="45" stroke="#2d1254" stroke-width="1"/>
+
+  <rect x="508" y="58" width="364" height="48" rx="4" fill="#1e1038"/>
+  <text x="520" y="77" fill="#ffb703" font-family="Courier New, monospace" font-size="13" font-weight="bold">-28% WORD ERROR RATE</text>
+  <text x="520" y="95" fill="#cfc7e8" font-family="Courier New, monospace" font-size="11">Faster-Whisper STT tuning @ UptoSkills</text>
+
+  <rect x="508" y="116" width="364" height="48" rx="4" fill="#1e1038"/>
+  <text x="520" y="135" fill="#00f5d4" font-family="Courier New, monospace" font-size="13" font-weight="bold">-57% HALLUCINATION RATE</text>
+  <text x="520" y="153" fill="#cfc7e8" font-family="Courier New, monospace" font-size="11">RAG retrieval grounding &amp; prompt design</text>
+
+  <rect x="508" y="174" width="364" height="48" rx="4" fill="#1e1038"/>
+  <text x="520" y="193" fill="#ff2e93" font-family="Courier New, monospace" font-size="13" font-weight="bold">SOLO MULTI-AGENT SYSTEM</text>
+  <text x="520" y="211" fill="#cfc7e8" font-family="Courier New, monospace" font-size="11">KaiNote: Notes, Tasks &amp; Calendar via LangGraph</text>
+</svg>
