@@ -5,30 +5,30 @@
   <text x="450" y="45" text-anchor="middle" fill="#ffb703" font-family="Courier New, monospace" font-size="16" font-weight="bold">GTA HUD // GITHUB.COM/ROX881</text>
   <line x1="140" y1="54" x2="760" y2="54" stroke="#2d1254" stroke-width="1"/>
   <g font-family="Courier New, monospace" font-size="14">
-    <text x="150" y="82" fill="#00f5d4">STARS</text><text x="380" y="82" text-anchor="end" fill="#fff">8</text>
-    <text x="150" y="108" fill="#00f5d4">COMMITS (YR)</text><text x="380" y="108" text-anchor="end" fill="#fff">178</text>
+    <text x="150" y="82" fill="#00f5d4">STARS</text><text x="380" y="82" text-anchor="end" fill="#fff">7</text>
+    <text x="150" y="108" fill="#00f5d4">COMMITS (YR)</text><text x="380" y="108" text-anchor="end" fill="#fff">166</text>
     <text x="150" y="134" fill="#00f5d4">PULL REQUESTS</text><text x="380" y="134" text-anchor="end" fill="#fff">2</text>
     <text x="150" y="160" fill="#00f5d4">FOLLOWERS</text><text x="380" y="160" text-anchor="end" fill="#fff">54</text>
-    <text x="150" y="186" fill="#00f5d4">PUBLIC REPOS</text><text x="380" y="186" text-anchor="end" fill="#fff">19</text>
+    <text x="150" y="186" fill="#00f5d4">PUBLIC REPOS</text><text x="380" y="186" text-anchor="end" fill="#fff">18</text>
   </g>
   <line x1="425" y1="64" x2="425" y2="192" stroke="#2d1254" stroke-width="1"/>
   
   <text x="470" y="72" fill="#ffffff" font-family="Courier New, monospace" font-size="13">JUPYTER NOTEBOOK</text>
-  <text x="745" y="72" text-anchor="end" fill="#00f5d4" font-family="Courier New, monospace" font-size="13">66%</text>
+  <text x="745" y="72" text-anchor="end" fill="#00f5d4" font-family="Courier New, monospace" font-size="13">68%</text>
   <rect x="470" y="77" width="275" height="6" rx="2" fill="#1e1038"/>
-  <rect x="470" y="77" width="158" height="6" rx="2" fill="#00f5d4"/>
+  <rect x="470" y="77" width="163" height="6" rx="2" fill="#00f5d4"/>
   <text x="470" y="98" fill="#ffffff" font-family="Courier New, monospace" font-size="13">PYTHON</text>
-  <text x="745" y="98" text-anchor="end" fill="#ff2e93" font-family="Courier New, monospace" font-size="13">19%</text>
+  <text x="745" y="98" text-anchor="end" fill="#ff2e93" font-family="Courier New, monospace" font-size="13">18%</text>
   <rect x="470" y="103" width="275" height="6" rx="2" fill="#1e1038"/>
-  <rect x="470" y="103" width="45" height="6" rx="2" fill="#ff2e93"/>
-  <text x="470" y="124" fill="#ffffff" font-family="Courier New, monospace" font-size="13">JAVASCRIPT</text>
+  <rect x="470" y="103" width="43" height="6" rx="2" fill="#ff2e93"/>
+  <text x="470" y="124" fill="#ffffff" font-family="Courier New, monospace" font-size="13">TYPESCRIPT</text>
   <text x="745" y="124" text-anchor="end" fill="#ffb703" font-family="Courier New, monospace" font-size="13">5%</text>
   <rect x="470" y="129" width="275" height="6" rx="2" fill="#1e1038"/>
   <rect x="470" y="129" width="12" height="6" rx="2" fill="#ffb703"/>
-  <text x="470" y="150" fill="#ffffff" font-family="Courier New, monospace" font-size="13">TYPESCRIPT</text>
-  <text x="745" y="150" text-anchor="end" fill="#fb5607" font-family="Courier New, monospace" font-size="13">5%</text>
+  <text x="470" y="150" fill="#ffffff" font-family="Courier New, monospace" font-size="13">JAVASCRIPT</text>
+  <text x="745" y="150" text-anchor="end" fill="#fb5607" font-family="Courier New, monospace" font-size="13">4%</text>
   <rect x="470" y="155" width="275" height="6" rx="2" fill="#1e1038"/>
-  <rect x="470" y="155" width="12" height="6" rx="2" fill="#fb5607"/>
+  <rect x="470" y="155" width="9" height="6" rx="2" fill="#fb5607"/>
   <text x="470" y="176" fill="#ffffff" font-family="Courier New, monospace" font-size="13">HTML</text>
   <text x="745" y="176" text-anchor="end" fill="#9b5de5" font-family="Courier New, monospace" font-size="13">3%</text>
   <rect x="470" y="181" width="275" height="6" rx="2" fill="#1e1038"/>
