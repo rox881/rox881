@@ -5,7 +5,7 @@
   <text x="450" y="45" text-anchor="middle" fill="#ffb703" font-family="Courier New, monospace" font-size="16" font-weight="bold">GTA HUD // GITHUB.COM/ROX881</text>
   <line x1="140" y1="54" x2="760" y2="54" stroke="#2d1254" stroke-width="1"/>
   <g font-family="Courier New, monospace" font-size="14">
-    <text x="150" y="82" fill="#00f5d4">STARS</text><text x="380" y="82" text-anchor="end" fill="#fff">7</text>
+    <text x="150" y="82" fill="#00f5d4">STARS</text><text x="380" y="82" text-anchor="end" fill="#fff">8</text>
     <text x="150" y="108" fill="#00f5d4">COMMITS (YR)</text><text x="380" y="108" text-anchor="end" fill="#fff">166</text>
     <text x="150" y="134" fill="#00f5d4">PULL REQUESTS</text><text x="380" y="134" text-anchor="end" fill="#fff">2</text>
     <text x="150" y="160" fill="#00f5d4">FOLLOWERS</text><text x="380" y="160" text-anchor="end" fill="#fff">54</text>
